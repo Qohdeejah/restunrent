@@ -1,0 +1,34 @@
+body{
+    margin: 0;
+   font-family: arial,sans-serif;
+    background-color: white;
+}
+.nav-container{
+    background-color: pink;
+    color: white;
+    padding:10px 0 ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 40px;
+    list-style: none;
+
+}
+.nav-logo h2{
+    margin: 0;
+    font-size: 24px;
+    color: white;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+.nav-links li a{
+    color: blue;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}

@@ -1,0 +1,181 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+h1, h2, h3 {
+  margin-bottom: 0.5em;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 2em;
+  background-color: #333;
+}
+
+.navbar .logo {
+  color: #fff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+
+.navbar a {
+  color: #fff;
+  padding: 0.5em 1em;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: blue;
+  border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 4em 1em;
+  background-image: url(w13.jpg);
+  color: white;
+  background-size: cover;
+  height: 90vh;
+  }
+
+.hero h2{
+    margin-top: 200px;
+
+}
+.typewritting{
+    display: inline-block;
+    border-right:2px solid black;
+    white-space:nowrap;
+    overflow: hidden;
+    animation: 
+    typing 3s steps(20, end),
+    blink 0.7s step-end infinite;
+}
+@keyframes typing {
+    from {width: 0;}
+    to{width: 100%;}
+    
+}
+.hero .btn {
+  background-color: #fff;
+  color: blue;
+  padding: 0.7em 1.5em;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+  background-color: #333;
+  color: white;
+}
+
+/* Projects Grid */
+.projects {
+  padding: 2em;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5em;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  padding-bottom: 1em;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card h3 {
+  margin: 0.5em 0;
+}
+
+.card p {
+  font-size: 0.9em;
+  padding: 0 1em;
+}
+
+.card .btn {
+  background-color:blue;
+  color: white;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.card .btn:hover {
+  background-color: #333;
+}
+
+/* About Section */
+.about {
+  padding: 2em;
+  background-color: white;
+}
+
+.about ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about li {
+  background-color: #f0f0f0;
+  margin: 0.3em 0;
+  padding: 0.5em;
+  border-radius: 5px;
+}
+
+/* Contact Section */
+.contact {
+  padding: 2em;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+input, textarea {
+  padding: 0.7em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button.btn {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 0.7em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.btn:hover {
+  background-color: #333;
+}

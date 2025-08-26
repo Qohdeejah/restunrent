@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: black;
+}
+.top-bar{
+    background-color: #000;
+    padding: 10px 20px;
+    color: white;
+    text-align: left;
+    font-size: 14px;
+}
+.navbar{
+    background-color: #f4f4f4;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar img{
+    height: 30px;
+}
+.nav-links a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.hero{
+    background:url(beauty.jpg);
+    height:80vh ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+.hero h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+}    
+.hero p{
+    margin: 5px 0;
+}
+.cta{
+    background: #1a1a1a;
+    padding: 40px;
+    text-align: center;
+}
+.cta-buttons button{
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background: #555;
+    color: white;
+    cursor: pointer;
+}
+.footer{
+    background-color: white;
+    padding: 20px;
+    color: black;
+    text-align: center;
+}
+.footer b {
+    color: black;
+}

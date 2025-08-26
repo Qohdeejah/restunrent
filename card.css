@@ -1,0 +1,26 @@
+.grid-container{
+    border: 2px solid pink;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+}
+.grid-container div{
+    border: 1px solid;
+    margin: 5px ;
+}
+img{
+    width: 150px;
+    height: 150px;
+}
+button {
+       background-color: rgb(224, 113, 131);
+       height: 50px;
+       width: 200;
+       border-radius: 20px;
+       font-weight: bold;
+       font-size: 20px;
+       cursor: pointer;
+    }
+    .beauty1{
+        grid-row: 1/3;
+    }
